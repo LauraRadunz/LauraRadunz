@@ -1,23 +1,32 @@
 ## Oi, eu sou a Laura 👋
 
-Estudante do **Técnico em Informática Integrado ao Ensino Médio** no **IFPR – Campus Cascavel** (conclusão em 2026).
+Formada no **Técnico em Informática Integrado ao Ensino Médio** pelo **IFPR – Campus Cascavel** (2026).
 
-Gosto de construir ferramentas para problemas que eu mesma tenho ou vejo de perto: um sistema de alerta visual para pessoas surdas, um app para acompanhar minhas redações do vestibular, um simulador de pilhas para as aulas de química.
+Gosto de construir ferramentas para problemas que eu mesma tenho ou vejo de perto: um sistema de alerta visual para pessoas surdas, um app para acompanhar minhas redações do vestibular, um app de finanças que divide os gastos da casa, um simulador de pilhas para as aulas de química.
 
-*Computer Science technical high school student at IFPR (Brazil). I build tools for real problems: assistive tech, study trackers and educational software. Most of my projects are documented in Portuguese.*
+*IT technical high school graduate from IFPR (Brazil, 2026). I build tools for real problems: assistive tech, study trackers and educational software. Most of my projects are documented in Portuguese.*
 
 ---
 
 ### Projetos em destaque
 
-| Projeto | O que é | Tecnologias |
-|---|---|---|
-| [**LUMNA**](https://github.com/LauraRadunz/LUMNA) | TCC: reconhece sons da casa com IA e avisa pessoas surdas por luzes coloridas e pelo Telegram, sem mandar áudio para a nuvem | Python, TensorFlow (YAMNet), Raspberry Pi, ESP32 |
-| [**RedaHub**](https://github.com/LauraRadunz/redahub) | App para registrar redações, acompanhar a evolução por banca e gênero e gerar relatório em PDF | Node.js, Express, PostgreSQL, PWA |
-| [**Finanças App**](https://github.com/LauraRadunz/GestaoFinanceiraPessoalSimples) | App de finanças pessoais com contas, metas, orçamento e perfis compartilhados | React Native, Expo, TypeScript, Firebase |
-| [**Simulador de Oxirredução**](https://github.com/LauraRadunz/Simulador_de_Oxirreducao) | Simulador de pilhas eletroquímicas para as aulas de química | Java, Swing |
-| [**Rumo Norte**](https://github.com/LauraRadunz/SiteParaEscoteiros) | Guia de campo escoteiro com plantas do Paraná, nuvens, nós, códigos e histórias interativas | JavaScript, PWA |
-| [**Diário Alimentar**](https://github.com/LauraRadunz/diario-alimentar) | Registro de refeições com calendário, fotos, busca e exportação em PDF | Python, Flask, PostgreSQL |
+| Projeto | O que é | Tecnologias | Acesse |
+|---|---|---|---|
+| [**LUMNA**](https://github.com/LauraRadunz/LUMNA) | TCC: reconhece sons da casa com IA e avisa pessoas surdas por luzes coloridas e pelo Telegram, sem mandar áudio para a nuvem | Python, TensorFlow (YAMNet), Raspberry Pi, ESP32 | [código](https://github.com/LauraRadunz/LUMNA) |
+| [**Carteira**](https://github.com/LauraRadunz/carteira-showcase) | Finanças pessoais e gastos divididos: contas, cartão de crédito com faturas, parcelas, gastos fixos, orçamento e perfis compartilhados | React Native, Expo, TypeScript, Firebase, PWA | [app](https://usecarteira.netlify.app) · [vitrine](https://github.com/LauraRadunz/carteira-showcase) |
+| [**RedaHub**](https://github.com/LauraRadunz/redahub-showcase) | Registro de redações do vestibular, com evolução por banca e gênero, simulados e relatório em PDF | Node.js, Express, PostgreSQL, PWA | [app](https://redahub.onrender.com) · [vitrine](https://github.com/LauraRadunz/redahub-showcase) |
+| [**Diário Alimentar**](https://github.com/LauraRadunz/diario-alimentar-showcase) | Registro de refeições com calendário, fotos, observações e relatório em PDF | Python, Flask, PostgreSQL | [app](https://diario-alimentar-jgmq.onrender.com) · [vitrine](https://github.com/LauraRadunz/diario-alimentar-showcase) |
+| [**Rumo Norte**](https://rumonorte.netlify.app) | Guia de campo escoteiro com plantas do Paraná, nuvens, nós, códigos e histórias interativas | JavaScript, PWA | [site](https://rumonorte.netlify.app) |
+| [**Simulador de Oxirredução**](https://github.com/LauraRadunz/Simulador_de_Oxirreducao) | Simulador de pilhas eletroquímicas para as aulas de química | Java, Swing | [código](https://github.com/LauraRadunz/Simulador_de_Oxirreducao) |
+
+### Outros projetos
+
+- [**Sistema de Biblioteca**](https://github.com/LauraRadunz/biblioteca-java): Java com Swing, JDBC e MVC com DAO
+- [**Streaming JPA**](https://github.com/LauraRadunz/streaming-jpa): mapeamento objeto-relacional com Spring Data JPA
+- [**Sockets em Python**](https://github.com/LauraRadunz/sockets-python): STOP multiplayer e chat com threads e semáforos
+- [**Docker Compose**](https://github.com/LauraRadunz/docker-compose-redes): redes isoladas, volumes e proxy reverso com Nginx
+
+O código do Carteira, do RedaHub e do Diário Alimentar é privado; as vitrines mostram as telas e os detalhes técnicos, e os apps estão no ar.
 
 ### Tecnologias que já usei
 
